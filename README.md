@@ -2,7 +2,7 @@
 
 A tiny Windows widget that counts how far your mouse has travelled — on the desktop and in games.
 
-![version](https://img.shields.io/badge/version-1.3%20Beta-blue) ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
+![version](https://img.shields.io/badge/version-1.4%20Beta-blue) ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-lightgrey) ![license](https://img.shields.io/badge/license-MIT-green)
 
 ![Mouse Odometer](https://raw.githubusercontent.com/Denis-228-rgb/mouse-odometer/main/screenshot.png)
 
@@ -17,15 +17,19 @@ A tiny Windows widget that counts how far your mouse has travelled — on the de
 
 ## Run it
 
-1. Download `MouseOdometer.exe` from **Releases** (or `mouse-odometer-1.3.zip` if you prefer an archive).
+1. Download `MouseOdometer.exe` from **Releases** (or `mouse-odometer-1.4.zip` if you prefer an archive).
 2. Run it — no installer, no admin rights.
 3. Windows 10/11, .NET Framework 4.8 is already included in the OS.
 
 The widget sits on the desktop and never covers your windows. Drag it with the left mouse button.
-Right click for the menu: reset, run at startup, language, support, exit.
+Right click for the menu: reset, theme, run at startup, language, support, exit.
 
 It tracks the mouse through Raw Input, so movement and clicks are counted even when a game has the cursor locked.
 Data lives in `%APPDATA%\MouseOdometer`.
+
+## Themes
+
+Six dark themes in the right-click menu → **Theme**: Midnight (default), OLED (pure black with green accent), Graphite, Nord, Dracula and Amber. The choice is saved in `state.txt`.
 
 ## Language
 
